@@ -1,0 +1,4 @@
+interface:
+  display_name: "猫狗照片转迪士尼风格"
+  short_description: "把真实猫狗照片画成迪士尼风格的静态图片，保留原有花纹、神态和蓬松毛感"
+  default_prompt: "用 $animal-toon 把我上传的猫狗实拍照转成迪士尼风格的图片，保留它原来的长相和神态。"
