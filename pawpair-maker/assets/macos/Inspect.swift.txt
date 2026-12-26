@@ -1,0 +1,15 @@
+
+do {
+    let file = URL(fileURLWithPath:CommandLine.arguments[1])
+    let out = URL(fileURLWithPath:CommandLine.arguments[2])
+    let sheet = try PetSheet(PetSheet.read(Data(contentsOf:file,options:.mappedIfSafe)))
+    for (n,image) in sheet.frames.enumerated() {
+        guard let png = NSBitmapImageRep(cgImage:image).representation(using:.png,properties:[:]) else {
+            throw PetError("无法输出预览。")
+        }
+        try png.write(to:out.appendingPathComponent("\(n+1).png"),options:.withoutOverwriting)
+    }
+} catch {
+    FileHandle.standardError.write(Data((error.localizedDescription+"\n").utf8))
+    exit(1)
+}

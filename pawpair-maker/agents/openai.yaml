@@ -1,0 +1,4 @@
+interface:
+  display_name: "用照片做桌宠"
+  short_description: "让 Agent 用你家猫狗的照片生图，在 Mac 或 Windows 本地封装桌宠"
+  default_prompt: "使用 $pawpair-maker 把这张宠物照片做成会敲键盘、玩鼠标和跑酷的桌宠，在当前电脑完成封装。"
